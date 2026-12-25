@@ -7,6 +7,12 @@ The game mimics the classic Flappy Bird mechanics — the bird is affected by gr
 
 ---
 
+![Browser demo of the game on a drawn ESP32 board](images/demo.webp)
+
+*Browser demo, using the same numbers as the ESP32 code.* **[Play it](https://shishir1607.github.io/#projects/flappy)**
+
+---
+
 ## ⚡ Features
 
 * 🎮 **Playable Flappy Bird clone** on a small OLED screen
